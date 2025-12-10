@@ -1,0 +1,132 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* PAGE HEADING */
+.PG.Heading {
+    text-align: center;
+}
+
+.PG.Heading h1 {
+    font-size: 38px;
+    font-weight: bold;
+    color: #053582;
+    text-transform: capitalize;
+}
+
+/* MAIN WRAPPER */
+.PG.Programs {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+}
+
+/* PROGRAM SECTIONS */
+.first, .second {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 40px;
+
+}
+
+/* Reverse layout for second section */
+.second {
+    background-color:lightslategray;
+    color: rgb(221, 14, 14);
+}
+.first{
+    background-color: aquamarine;
+    color: brown;
+}
+
+/* TEXT CONTENT */
+.Content {
+    width: 70%;
+}
+
+.Content h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: black;
+    text-align: center;
+}
+
+.Content p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* IMAGE SECTION */
+.Image {
+    width: 50%;
+}
+
+.Image img {
+    width: 80%;
+    height: 50%;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+    .Content h1 {
+        font-size: 28px;
+    }
+    .Content p {
+        font-size: 15px;
+    }
+    .PG.Heading h1 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .first, .second {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Content, .Image {
+        width: 100%;
+    }
+
+    .Image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Content h1 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .PG.Heading h1 {
+        font-size: 26px;
+    }
+
+    .Content h1 {
+        font-size: 22px;
+    }
+
+    .Content p {
+        font-size: 14px;
+    }
+}

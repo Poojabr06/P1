@@ -1,0 +1,551 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #fff;
+}
+
+.container {
+    width: min(1100px, 94%);
+    margin: auto;
+}
+
+/* Header */
+.site-header {
+    background: #fff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Navigation */
+.nav-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.nav-list {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #111;
+    padding: 0.5rem;
+}
+
+.has-sub {
+    position: relative;
+}
+
+.sub {
+    display: none;
+    position: absolute;
+    background: #fff;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+    list-style: none;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.has-sub:hover .sub {
+    display: block;
+}
+
+.sub a {
+    display: block;
+    padding: 0.5rem 1rem;
+}
+
+/* Hero */
+.hero {
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    color: black;
+    background-color: purple;
+}
+
+.hero-overlay {
+    width: 100%;
+    padding: 4rem 0;
+    display: flex;
+}
+
+.hero-content {
+    max-width: 700px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    margin-bottom: 0.2rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.lead {
+    opacity: 0.95;
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.btn.primary {
+    background: #0b62b3;
+    color: white;
+    justify-content: center;
+}
+
+.btn.ghost {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn.small {
+    padding: .4rem .8rem;
+}
+
+/* Admissions Strip */
+.admissions-strip {
+    background: #f6f8fb;
+    padding: 1rem 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.admissions-strip .container {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.container a {
+    width: 30%;
+    place-content: center;
+}
+/* carousel */
+.carousel-inner{
+    align-items: center;
+    height: 86vh;
+    width: 100vh;
+}
+
+/* About */
+.about {
+    padding: 3rem 0;
+}                   
+
+.grid {
+    display: flex;
+    grid-template-columns: auto ;
+    gap: 2rem;
+    align-items: center;
+    height: auto;
+    justify-content: space-around;
+}
+
+.about-image img {
+    width: 90%;
+    height: 40%;
+    border-radius: 8px;
+}
+
+/* Cards */
+.academics-section h1 {
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+.program-box {
+    background: #4b0055;
+    /* Purple background */
+    color: #fff;
+    border-radius: 8px;
+}
+
+.program-box p {
+    line-height: 1.7;
+}
+
+.img-fluid {
+    border-radius: 8px;
+}
+
+/* Partners */
+.partners {
+    text-align: center;
+    padding: 0.3rem;
+}
+
+.partners-logos {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.partners-logos img {
+    height: 45px;
+}
+
+/* Footer */
+/* Footer Background */
+.footer {
+    background: #3a0a39;
+    color: #fff;
+    padding: 50px 40px;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Left side */
+.footer-left {
+    width: 45%;
+    line-height: 1.7;
+}
+
+.footer-left h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-left a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Social Icons */
+.social-icons{
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+    border-radius: 5px;
+    font-size: 25px;
+   }
+.copyright{
+    text-align: center;
+}
+
+/* Right side */
+.footer-right {
+    width: 45%;
+}
+
+.footer-links h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+.footer-links a {
+    display: block;
+    color: #fff;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+.policies {
+    margin-top: 30px;
+}
+
+/* Copyright */
+copyright {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-list {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        right: 0;
+        top: 100%;
+        padding: 1rem;
+        border-radius: 5px;
+        min-width: 200px;
+    }
+
+    .nav-list.open {
+        display: flex;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive section */
+
+/* -------------------- GLOBAL STYLES -------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #fff;
+}
+
+section, div {
+    width: 100%;
+}
+
+/* -------------------- COMMON CONTAINER STYLES -------------------- */
+
+.About, 
+.Vision, 
+.Mission, 
+.values,
+.Leadership,
+.MCA,
+.MBA,
+.SD {
+    padding: 50px 8%;
+}
+
+/* -------------------- ABOUT SECTION -------------------- */
+
+.About {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.About .Para h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.About .Para p {
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.About .Image img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: 10px;
+}
+
+/* -------------------- VISION SECTION -------------------- */
+
+.Vision .Para {
+    text-align: center;
+}
+
+.Vision img {
+    width: 100%;
+    max-width: 350px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.Vision h1 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.Vision p {
+    font-size: 18px;
+    line-height: 28px;
+}
+
+/* -------------------- MISSION SECTION -------------------- */
+
+.Mission {
+    text-align: left;
+}
+
+.Mission h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.Mission p {
+    margin-bottom: 15px;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+/* -------------------- VALUES SECTION -------------------- */
+
+.values h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.values p {
+    margin-bottom: 15px;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+/* -------------------- LEADERSHIP SECTIONS -------------------- */
+
+.Leadership,
+.MCA,
+.MBA,
+.SD {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.Leadership img,
+.MCA img,
+.MBA img,
+.SD img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 10px;
+}
+
+.Content h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.Content p {
+    font-size: 18px;
+    line-height: 28px;
+}
+
+/* -------------------- RESPONSIVE DESIGN -------------------- */
+
+/* ---------- Laptop (1024px) ---------- */
+@media (max-width: 1024px) {
+
+    .About,
+    .Leadership,
+    .MCA,
+    .MBA,
+    .SD {
+        gap: 25px;
+    }
+
+    .About .Para h1 {
+        font-size: 30px;
+    }
+
+    .Content h1 {
+        font-size: 26px;
+    }
+
+    .About .Image img {
+        max-width: 380px;
+    }
+}
+
+/* ---------- Tablet (768px) ---------- */
+@media (max-width: 768px) {
+
+    /* Stack layout vertically */
+    .About,
+    .Leadership,
+    .MCA,
+    .MBA,
+    .SD {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .About .Para h1,
+    .Vision h1,
+    .Mission h1,
+    .values h1,
+    .Content h1 {
+        font-size: 28px;
+    }
+
+    img {
+        max-width: 80%;
+        margin: auto;
+    }
+
+    p {
+        font-size: 16px !important;
+        line-height: 26px !important;
+    }
+}
+
+/* ---------- Mobile (480px) ---------- */
+@media (max-width: 480px) {
+
+    .About,
+    .Vision,
+    .Mission,
+    .values,
+    .Leadership,
+    .MCA,
+    .MBA,
+    .SD {
+        padding: 30px 5%;
+    }
+
+    .About .Para h1,
+    .Vision h1,
+    .Mission h1,
+    .values h1,
+    .Content h1 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 15px !important;
+        line-height: 24px !important;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
